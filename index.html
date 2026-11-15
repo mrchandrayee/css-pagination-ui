@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>CSS Pagination UI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="page">
+  <h1>CSS Pagination UI</h1>
+  <section class="board" aria-label="Ten pagination interface styles">
+    <article class="demo-card">
+      <h2><b>1</b> CLASSIC NUMBERED</h2>
+      <div class="classic pagination" aria-label="Classic numbered pagination">
+        <button data-step="-1" aria-label="Previous page">‹</button>
+        <button data-page="1">1</button><button data-page="2" class="selected">2</button>
+        <button data-page="3">3</button><span>…</span><button data-page="12">12</button>
+        <button data-step="1" aria-label="Next page">›</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>2</b> MINIMAL TEXT + ARROWS</h2>
+      <div class="minimal pagination">
+        <button data-step="-1" aria-label="Previous page">←</button>
+        <span class="page-readout">Page 1 of 12</span>
+        <button data-step="1" aria-label="Next page">→</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>3</b> DOT INDICATORS</h2>
+      <div class="dots pagination" aria-label="Dot pagination">
+        <button class="active" data-page="1" aria-label="Page 1"></button>
+        <button data-page="2" aria-label="Page 2"></button>
+        <button data-page="3" aria-label="Page 3"></button>
+        <button data-page="4" aria-label="Page 4"></button>
+        <button data-page="5" aria-label="Page 5"></button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>4</b> PILL / SEGMENTED</h2>
+      <div class="segmented pagination" aria-label="Segmented pagination">
+        <button class="selected" data-page="1">1</button><button data-page="2">2</button>
+        <button data-page="3">3</button><button data-page="4">4</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>5</b> LOAD MORE</h2>
+      <div class="loadmore pagination">
+        <button class="load-button">Load more results ↓</button>
+        <div class="load-track"><span></span></div>
+        <span class="load-count">20 of 100 loaded</span>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>6</b> COMPACT JUMP-TO-PAGE</h2>
+      <div class="jump pagination">
+        <button data-step="-1" aria-label="Previous page">‹</button>
+        <input type="number" min="1" max="12" value="1" aria-label="Jump to page">
+        <span>of 12</span>
+        <button data-step="1" aria-label="Next page">›</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>7</b> PROGRESS BAR</h2>
+      <div class="progress pagination">
+        <div class="progress-track"><span></span></div>
+        <div class="progress-controls"><button data-step="-1">‹ Prev</button><span>Step 1 of 12</span><button data-step="1">Next ›</button></div>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>8</b> BORDERED SQUARES</h2>
+      <div class="squares pagination">
+        <button data-page="1">1</button><button class="selected" data-page="2">2</button>
+        <button data-page="3">3</button><button data-page="4">4</button><button data-page="5">5</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>9</b> UNDERLINE TABS</h2>
+      <div class="underlined pagination">
+        <button class="active" data-page="1">1</button><button data-page="2">2</button>
+        <button data-page="3">3</button><button data-page="4">4</button>
+        <button data-page="5">5</button><button data-page="6">6</button>
+      </div>
+    </article>
+
+    <article class="demo-card">
+      <h2><b>10</b> STEPPER WITH LABELS</h2>
+      <div class="stepper pagination">
+        <div class="step active" data-step-index="0"><i>✓</i><span>Cart</span></div>
+        <div class="step" data-step-index="1"><i>2</i><span>Shipping</span></div>
+        <div class="step" data-step-index="2"><i>3</i><span>Payment</span></div>
+        <div class="step" data-step-index="3"><i>4</i><span>Confirm</span></div>
+      </div>
+    </article>
+  </section>
+  <p class="hint">Comment "pagination" for code</p>
+  <footer><span>CSS PAGINATION COLLECTION</span><button id="reset" type="button">Reset demos ↺</button></footer>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
